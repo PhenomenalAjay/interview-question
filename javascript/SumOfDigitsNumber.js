@@ -7,7 +7,8 @@ r1.question("enter the number : ",(input)=>{
     let num = parseInt(input);
     let rem = 0 ;
      let temp = 0 ;
-     for(let i = 0 ;i<=num+1;i++){
+     let length = num.toString().length;
+     for(let i = 0 ;i<=length;i++){
         rem = num%10;
         temp += rem ;
         num = Math.floor(num/10);
