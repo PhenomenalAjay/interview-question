@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class armstrong{
+public class Armstrong{
     public static void main(String[]args){
         Scanner obj = new Scanner(System.in);
         System.out.println("enter the number");

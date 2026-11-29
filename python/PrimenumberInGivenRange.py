@@ -1,7 +1,10 @@
-num1 = int(input("enter the num1: "))
-num2 = int(input("enter the num2: "))
-
-for i in range(num1 ,num2+1):
-    if i%2!=0:
-        print(i," ")
-        
+count = int(input("enter the number: "))
+for i in range(2,count+1):
+	num = i
+	isPrime = True
+	for j in range(2,num):
+		if num%j==0:
+			isPrime=False
+			break
+	if isPrime:
+  		 print(num,end=" ")
