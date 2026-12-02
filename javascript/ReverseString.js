@@ -4,7 +4,7 @@ const r1 = readline.createInterface({
     output : process.stdout
 });
 r1.question('eneter the word :',(word)=>{
-    temp = ' ';
+    temp = '';
     for(let i = word.length-1;i>=0;i--){
         temp = temp + word[i];
     }
